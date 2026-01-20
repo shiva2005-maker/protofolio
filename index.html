@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>profolio-shiva</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/cf9feaee73.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="header">
+        <div class="container">
+            <nav>
+                <img src="./Images/logo.png" alt="logo" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#protofolio">Portofolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="profile">
+                <div class="header-text">
+                    <h1>Hi, I'm <span>shiva</span> <br> a MERN stack developer</h1>
+                </div>
+                <div>
+                    <img src="./Images/suitimg.jpeg" alt="img">
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="./Images/hodimg.jpeg" alt="profile-image">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>I’m an aspiring MERN Stack Developer passionate about building modern, responsive, and
+                        user-friendly web applications. I have hands-on experience with HTML, CSS, JavaScript, React.js,
+                        Node.js, Express.js, and MongoDB.
+                        I developed projects like a User Enquiry Form application and a Freelancing Website,
+                        implementing secure REST APIs, authentication, and smooth frontend-backend integration using
+                        Axios.
+                        I’m actively looking for opportunities where I can contribute to real-world projects, learn from
+                        experienced developers, and grow as a full-stack developer.
+                        I enjoy learning new technologies and building real-world projects.</p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <span>Frontend</span>
+                            <li>HTML,CSS,Javascript</li>
+                            <li>React.js</li>
+                            <li>Bootstrap,Tailwind CSS</li>
+                            <span>Backend</span>
+                            <li>Node.js,Express.js</li>
+                            <li>REST APIs,JWT Authentication</li>
+                            <span>Database</span>
+                            <li>MongoDB,SQL</li>
+                            <span>Tools</span>
+                            <li>Git,Github</li>
+                            <li>VS Code,Postman,MongoDB Compass</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents " id="experience">
+                        <ul>
+                            <span>Web development intern</span>
+                            <p class="duration">Duration:(December 2025-January 2026)</p>
+                            <li>Built MERN stack features using React, Node, Express, MongoDB</li>
+                            <li>Created REST APIs + performed CRUD operations</li>
+                            <li>Integrated frontend & backend using Axios</li>
+                            <li>Managed code using Git & GitHub</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents " id="education">
+                        <ul>
+                            <span>B.Tech(AI&Data science)</span>
+                            <li>Gurunanak Institute of Technology,Hyderabad(2024-present) </li>
+                            <span>Diploma(ECE)</span>
+                            <li> Mahaveer Institute of Science & Technology,Hyderabad(2021-2024) </li>
+                            <span>SSC</span>
+                            <li>Sri Vidya Bharathi High School ,Hyderabad </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="services" id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+
+                <div class="services-col">
+                    <h2>Frontend Development</h2>
+                    <p>Building responsive and interactive user interfaces using HTML,CSS,JavaScript ,React.js,Bootstrap
+                        and Tailwind CSS </p>
+                    <a href="">learn more</a>
+                </div>
+                <div class="services-col">
+                    <h2>Backend & API Development</h2>
+                    <p>Developing secure REST APIs using Node.js and Express.js with proper authentication,validations
+                        and error handling</p>
+                    <a href="">learn more</a>
+                </div>
+                <div class="services-col">
+                    <h2>Database Management</h2>
+                    <p>Working with MongoDB and CRUD operations to store, manage and retrive application data
+                        efficiently
+                    </p>
+                    <a href="">learn more</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="" id="protofolio">
+        <div class="container">
+            <h1 class="sub-title">
+                My work
+            </h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="./Images/Userenquiryform.jpg" alt="work1">
+                    <div class="layer">
+                        <h3>User Enquiry Form (MERN Stack)</h3>
+                        <p>Description:
+                            Developed a responsive user enquiry form application with real-time validation. Created REST
+                            APIs to handle form submissions and stored the data securely in MongoDB. Integrated frontend
+                            and backend using Axios.
+                            Tech Used: React.js, Node.js, Express.js, MongoDB, Axios</p>
+                        <a href="https://github.com/shiva2005-maker/userenquery">
+                            <i class="fa-solid fa-link"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="./Images/freelancing.jpg" alt="work 2">
+                    <div class="layer">
+                        <h3>Freelancing Website (MERN Stack)</h3>
+                        <p>Description:
+                            Built a freelancing website where users can explore services and interact with the platform.
+                            Implemented frontend pages with React and connected backend APIs for smooth data handling.
+                            Designed responsive UI and organized the project with clean code structure.
+                            Tech Used: React.js, Node.js, Express.js, MongoDB, JWT</p>
+                        <a href="https://github.com/shiva2005-maker/freelancing-website-clone-MERN-">
+                            <i class="fa-solid fa-link"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="./Images/filemanagementsystem.jpg" alt="work3">
+                    <div class="layer">
+                        <h3> File Management System (MERN Project)</h3>
+                        <p>Description:
+                            Created a file management web application that allows users to upload, view and manage
+                            files. Implemented authentication and connected database for storing file details. Focused
+                            on smooth UI and secure backend integration.
+                            Tech Used: React.js, Node.js, Express.js, MongoDB, Multer</p>
+                        <a href="https://github.com/shiva2005-maker/File-management-system">
+                            <i class="fa-solid fa-link"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <a href="https://github.com/shiva2005-maker" class="btn">See more</a>
+        </div>
+    </div>
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">contact me</h1>
+                    <p>diddishivakumar123@gmail.com</p>
+                    <div class="social-icons">
+                        <a
+                            href="https://www.linkedin.com/in/diddi-shiva-kumar-023591389?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i
+                                class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://github.com/shiva2005-maker/"><i class="fa-brands fa-github"></i></a>
+                    </div>
+
+                    <a href="Images/Diddishivaresume.pdf" download class="btn btn2">Download resume</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="your name" required>
+                        <input type="email" name="Email" placeholder="your email" required>
+                        <textarea name="Message" row="6" placeholder="your message"></textarea>
+                        <input type="submit" class="btn btn2">
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright @ shiva.</p>
+        </div>
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
